@@ -1,0 +1,27 @@
+[itemtooltip]
+durability=Durability: <current>%
+repairstationtip=Can repair tools & armor
+repairKitTip=Can be used in a Repair Station to repair Tools & Armor
+repairKitTip2=Less effective at repairs than other repair materials
+fakeAnyLogTipMat=Crafting Material
+fakeAnyLogTip=All log types
+
+[ui]
+repairplaceitem=Insert a repairable item to view required materials.
+repairbutton=Repair
+notbroken=Already in perfect condition!
+repairItemsHeader=Usable Items:
+notwanted=Not repairable!
+// diffcasualeffect6=Items are 70% less likely to loose durability
+// diffadventureeffect6=Items are 40% less likely to loose durability
+// diffclassiceffect6=Items loose durability at a normal rate
+// diffhardeffect6=Items loose durability 20% faster
+// diffbrualeffect6=Items loose durability 45% faster
+
+[object]
+RepairStation=Repair Station
+
+[item]
+RepairStation=Repair Station
+repairKit=Repair Kit
+fakeAnyLog=Any log
